@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+  background: #f3f4f6;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.header {
+  margin-bottom: 1.25rem;
+}
+.header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.9rem;
+}
+.header .subtitle {
+  margin: 0;
+  color: #6b7280;
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+.summary .stat {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  flex: 1 1 120px;
+  margin-bottom: 0;
+  text-align: center;
+  padding: 0.9rem 0.5rem;
+}
+.summary .stat .stat-number {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.summary .stat .stat-label {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.75rem;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+.form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.form-grid label.full {
+  grid-column: 1/-1;
+}
+.form-grid input, .form-grid select, .form-grid textarea {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.4rem;
+  background: #fff;
+}
+
+.btn {
+  font: inherit;
+  background: #1d4ed8;
+  color: #fff;
+  border: 0;
+  border-radius: 0.4rem;
+  padding: 0.55rem 1.1rem;
+  cursor: pointer;
+  justify-self: start;
+}
+.btn:hover {
+  background: #1e40af;
+}
+
+.btn-small {
+  font: inherit;
+  font-size: 0.8rem;
+  background: #e5e7eb;
+  color: #1f2937;
+  border: 0;
+  border-radius: 0.35rem;
+  padding: 0.3rem 0.6rem;
+  margin-right: 0.3rem;
+  cursor: pointer;
+}
+.btn-small:hover {
+  background: #d1d5db;
+}
+
+.form-message {
+  align-self: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+  margin-bottom: 1rem;
+}
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.filters input, .filters select {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.4rem;
+}
+
+.tickets {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+.tickets th, .tickets td {
+  text-align: left;
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #d1d5db;
+  vertical-align: top;
+}
+.tickets th {
+  color: #6b7280;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.tickets small {
+  color: #6b7280;
+}
+.tickets .badge-open {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #b45309;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-in_progress {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #1d4ed8;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-resolved {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #15803d;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-closed {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #6b7280;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-low {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #6b7280;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-medium {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #1d4ed8;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-high {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #b45309;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .badge-critical {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  background: #b91c1c;
+  text-transform: capitalize;
+  white-space: nowrap;
+}
+.tickets .actions {
+  white-space: nowrap;
+}
+
+.footer {
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+.footer code {
+  background: #e5e7eb;
+  padding: 0.1rem 0.3rem;
+  border-radius: 0.3rem;
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .tickets {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/*# sourceMappingURL=app.css.map */
